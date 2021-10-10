@@ -15,11 +15,11 @@ Et nous allons commencer par revoir la structure du projet.
     ├─ config/
     ├─ public/
     ├─ src/
-	|	|
-	|	├─ Controller/
-	|	├─ Entity/
-	|	└─ Repository/
-	|
+    |    |
+    |    ├─ Controller/
+    |    ├─ Entity/
+    |    └─ Repository/
+    |
     └─ templates/
 
 Comme vous le constatez il n'est pas possible par défaut d'obtenir des url personnalisées. Ainsi vous exposez le nom de vos scripts et êtes limités pour fournir des url user friendly ce qui est une mauvaise pratique.
