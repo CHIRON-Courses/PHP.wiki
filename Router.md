@@ -10,17 +10,17 @@ Pour cela nous devrons revoir une bonne partie du code du projet.
 
 Et nous allons commencer par revoir la structure du projet.
 
-    project-name/
-    |
-    ├─ config/
-    ├─ public/
-    ├─ src/
-    |    |
-    |    ├─ Controller/
-    |    ├─ Entity/
-    |    └─ Repository/
-    |
-    └─ templates/
+   project-name/
+   |
+   ├─ config/
+   ├─ public/
+   ├─ src/
+   |   |
+   |   ├─ Controller/
+   |   ├─ Entity/
+   |   └─ Repository/
+   |
+   └─ templates/
 
 Comme vous le constatez il n'est pas possible par défaut d'obtenir des url personnalisées. Ainsi vous exposez le nom de vos scripts et êtes limités pour fournir des url user friendly ce qui est une mauvaise pratique.
 
