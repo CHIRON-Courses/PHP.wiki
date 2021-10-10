@@ -65,7 +65,7 @@ MySQL est un système de gestion de bases de données relationnelles. Il est dis
 
 PhpMyAdmin est une application Web de gestion pour les systèmes de gestion de base de données MySQL réalisée principalement en PHP et distribuée sous licence GNU GPL.
 
-[Xampp](https://www.apachefriends.org/fr/index.html) [Wamp](https://www.wampserver.com/) [Mamp](https://www.mamp.info/en/downloads/)
+[Laragon](https://laragon.org/) [Xampp](https://www.apachefriends.org/fr/index.html) [Wamp](https://www.wampserver.com/) [Mamp](https://www.mamp.info/en/downloads/)
 
 ----------
 
