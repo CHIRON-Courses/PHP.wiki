@@ -12,10 +12,10 @@ PHP est un "langage de programmation" `libre`, principalement utilisé pour prod
 -   2004 : PHP 5, powered by the Zend Engine 2.0, le model objet gagne en maturité.
 -   2015 : PHP 7, powered by the Zend Engine 3.0, les performances sont améliorés et le typage est renforcé.
 -   2020 : PHP 8, powered by the Zend Engine 4.0 :
-   -   les performances sont une fois de plus améliorés, grâce au JiT (Just in Time compilation)
-   -   le typage est consolidé avec l'union de type et de nouveau type (static et mixed)
-   -   l'ajout de l'expression match
-   -   l'ajout d'une nouvelle syntaxe, le nullsafe operator
+    -   les performances sont une fois de plus améliorés, grâce au JiT (Just in Time compilation)
+    -   le typage est consolidé avec l'union de type et de nouveau type (static et mixed)
+    -   l'ajout de l'expression match
+    -   l'ajout d'une nouvelle syntaxe, le nullsafe operator
 
 PHP est le langage le plus utilisé côté serveur (environ 80%). [W3Techs](https://w3techs.com/)
 
