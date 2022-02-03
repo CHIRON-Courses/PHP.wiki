@@ -2,7 +2,8 @@
 
 ## Déclarations
 
-Le `$` permet de déclarer une variable. Le premier caractère est soit un souligné (underscore `_`), soit une lettre A-Z ou a-z. Peut venir ensuite autant de chiffre, lettre ou de souligné que souhaité.
+Le `$` permet de déclarer une variable. Le premier caractère est soit un souligné (underscore `_`), soit une lettre A-Z
+ou a-z. Peut venir ensuite autant de chiffre, lettre ou de souligné que souhaité.
 
 ### [Var](https://www.php.net/manual/fr/language.variables.php)
 
@@ -10,7 +11,8 @@ Le `$` permet de déclarer une variable. Le premier caractère est soit un souli
 $foo;
 ```
 
-En cas de passage par référence il est possible de ne pas affecter de valeur à une variable. Hormis ce cas vous devez fournir une valeur, le type n'est pas à déclarer et il peut varier.
+En cas de passage par référence, il est possible de ne pas affecter de valeur à une variable. Hormis ce cas, vous devez
+fournir une valeur, le type n'est pas à déclarer et il peut varier.
 
 ```php
 $foo = true;
@@ -46,7 +48,8 @@ ${$foo} = "baz";
 echo $bar; // baz
 ```
 
-Ceci peut être pratique quand vous chainer des interprétations de valeur, comme construire un objet à partir d'un identifiant dynamique stocké.
+Ceci peut être pratique quand vous chainer des interprétations de valeur, comme construire un objet à partir d'un
+identifiant dynamique stocké.
 
 ----------
 
@@ -65,7 +68,8 @@ C'est utile quand une fonction modifie une variable en utilisant sa référence 
 
 ### [Constantes](https://www.php.net/manual/fr/language.constants.php)
 
-Les constantes sont des espace de stockages dont la valeur ne peut pas varier. Elle est accessible en lecture mais pas en écriture.
+Les constantes sont des espaces de stockages dont la valeur ne peut pas varier. Elle est accessible en lecture, mais pas
+en écriture.
 
 Pour les déclarer il faut utiliser la fonction `define`.
 
@@ -125,7 +129,8 @@ $message = "Hello $name";
 echo $message; // Hello John
 ```
 
-Moins populaire le HEREDOC existe pourtant, nous passerons sur la NOWDOC. L'identifiant de fin de bloc ne doit pas être indenté.
+Moins populaire le HEREDOC existe pourtant, nous passerons sur la NOWDOC. L'identifiant de fin de bloc ne doit pas être
+indenté.
 
 ```php
 $name = 'John';
@@ -168,7 +173,8 @@ $foo = ['foo', 'bar', 'baz'];
 
 #### Associatif
 
-Par défaut chaque élément du tableau est associé à un indice numérique pour pouvoir y accéder. Sur ce langage il est possible de choisir les indices des éléments, c'est l'équivalent d'une map.
+Par défaut chaque élément du tableau est associé à un indice numérique pour pouvoir y accéder. Sur ce langage, il est
+possible de choisir les indices des éléments, c'est l'équivalent d'une map.
 
 ```php
 $colorList = [
@@ -184,7 +190,7 @@ $colorList = [
 
 #### Accéder à un élément d'un tableau
 
-Il faut se référer à ses indexes.
+Il faut se référer à ses index.
 
 ```php
 echo $foo[1]; // bar
@@ -210,7 +216,8 @@ La fonction `array_pop` renvoie et supprime le dernier élément du tableau.
 echo array_pop($foo); // baz
 ```
 
-La méthode `splice` modifie le contenu d'un tableau en retirant des éléments et/ou en ajoutant de nouveaux éléments à même le tableau puis le ré-indexé.
+La méthode `splice` modifie le contenu d'un tableau en retirant des éléments et/ou en ajoutant de nouveaux éléments à
+même le tableau puis le ré-indexé.
 
 ```php
 array_splice($foo, 2, 1);
@@ -234,9 +241,10 @@ echo array_push($foo, 'thud'); // 4
 
 ## Object
 
-Loin d’apprendre la programmation objet maintenant, penchons nous sur ce type.
+Loin d’apprendre la programmation objet maintenant, penchons-nous sur ce type.
 
-Tous les objets possèdent une valeur qui est modifiée par référence : quand vous passerez un objet en argument et que vous le modifiez, vous ne modifiez pas une copie comme pour les types primitifs, il sera modifié dans le contexte d'appel.
+Tous les objets possèdent une valeur qui est modifiée par référence : quand vous passerez un objet en argument et que
+vous le modifiez, vous ne modifiez pas une copie comme pour les types primitifs, il sera modifié dans le contexte d'appel.
 
 ### Déclaration
 
@@ -248,7 +256,8 @@ Instancier une `classe`.
 $obj = new stdClass();
 ```
 
-Un constructeur standard est disponible avec la classe `stdClass`. C'est une classe dont vous pouvez ajouter et récupérer les attributs de façon publiques.
+Un constructeur standard est disponible avec la classe `stdClass`. C'est une classe dont vous pouvez ajouter et
+récupérer les attributs de façon publique.
 
 ----------
 
@@ -278,7 +287,3 @@ L'opérateur instanceof s'utilise pour vérifier si la première opérande est d
 ```php
 var_dump($obj instanceof stdClass);
 ```
-
-----------
-
-[Retour au sommaire](_Sidebar.md)

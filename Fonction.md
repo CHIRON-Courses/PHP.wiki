@@ -1,6 +1,8 @@
 # Fonctions
 
-Les fonctions sont des objets Function qui permettent d'encapsuler des instructions dans un bloc afin d'y faire appel. Les fonctions peuvent posséder des arguments afin de leur transmettre des valeurs et peuvent également retourner une valeur de fin d'instruction.
+Les fonctions sont des objets Function qui permettent d'encapsuler des instructions dans un bloc afin d'y faire appel.
+Les fonctions peuvent posséder des arguments afin de leur transmettre des valeurs et peuvent également retourner une
+valeur de fin d'instruction.
 
 ## Déclaration
 
@@ -21,7 +23,7 @@ La première ligne est, ce qu'on appelle, la signature de la fonction. Dans notr
 function maFonction()
 ```
 
-Ce qui suit est le bloc d'instruction de la fonction, réprésenté par des accolades `{}`.
+Ce qui suit est le bloc d'instruction de la fonction, représenté par des accolades `{}`.
 
 Pour utiliser une fonction, il suffit de l'appeler grâce à sa signature.
 
@@ -33,20 +35,23 @@ maFonction();
 
 -   return [expression = null];
 
-L'instruction return renvoie la valeur de l'expression qui lui succède et met fin à l'exécution des instructions d'une fonction. L'expression de retour est optionnelle et sa valeur par défaut est null.
+L'instruction return renvoie la valeur de l'expression qui lui succède et met fin à l'exécution des instructions d'une
+fonction. L'expression de retour est optionnelle et sa valeur par défaut est null.
 
 ```php
-function maFontion()
+function maFonction()
 {
     return true;
 }
 
-echo maFontion(); // true
+echo maFonction(); // true
 ```
 
 ### Les arguments
 
-La signature d'une fonction peut comporter des arguments ou paramètres, ce sont des valeurs ou des objets qui seront transmis sous forme de variables locales à la fonction. Les objets sont passés par référence ce qui signifie qu'ils ne sont pas copiés et que leurs modifications au sein de la fonction impactent l'objet en dehors de la fonction.
+La signature d'une fonction peut comporter des arguments ou paramètres, ce sont des valeurs ou des objets qui seront
+transmis sous forme de variables locales à la fonction. Les objets sont passés par référence ce qui signifie qu'ils ne
+sont pas copiés et que leurs modifications au sein de la fonction impactent l'objet en dehors de la fonction.
 
 Il est possible de déclarer plusieurs arguments dans la signature d'une fonction.
 
@@ -82,7 +87,8 @@ Si vous fournissez le mauvais type la valeur sera convertie si c'est possible.
 
 ### Portée
 
-Une variable déclarée dans une fonction est locale : elle n'est pas disponible en dehors du bloc d'instruction de la fonction. Pour qu'une fonction utilise une variable déclarée localement, il faut utiliser le mot `global`.
+Une variable déclarée dans une fonction est locale : elle n'est pas disponible en dehors du bloc d'instruction de la
+fonction. Pour qu'une fonction utilise une variable déclarée localement, il faut utiliser le mot `global`.
 
 ```php
 $message = "Hello";
@@ -95,7 +101,3 @@ function helloWorld(): string
 
 echo helloWorld(); // Hello World
 ```
-
-----------
-
-[Retour au sommaire](_Sidebar.md)

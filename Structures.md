@@ -26,7 +26,9 @@ La chaine de caractères ne sera pas incrémentée dans l'ordre de valeur Unicod
 
 ### Affectation
 
-Les opérateurs d'affectation affectent une valeur après avoir effectué un calcul, ils simplifient l'écriture d'opérations. Ils réunissent l'opérateur = et les opérateurs arithmétiques, les opérateurs binaires peuvent aussi êtres simplifiés par un opérateur d'affectation mais nous les aborderons plus tard.
+Les opérateurs d'affectation affectent une valeur après avoir effectué un calcul, ils simplifient l'écriture
+d'opérations. Ils réunissent l'opérateur = et les opérateurs arithmétiques, les opérateurs binaires peuvent aussi êtres
+simplifiés par un opérateur d'affectation, mais nous les aborderons plus tard.
 
 | Opération | Syntaxe | Exemple |
 |--|--|--|
@@ -45,7 +47,9 @@ Pendant une opération si les valeurs ne correspondent pas au type attendu un wa
 
 ### Comparaison
 
-Les opérateurs de comparaison effectuent une comparaison portant sur la valeur ou sur le type et la valeur, soit une comparaison stricte. Ils renvoient un boolean, true si les éléments sont égaux pour la comparaison ou false s'ils ne le sont pas.
+Les opérateurs de comparaison effectuent une comparaison portant sur la valeur ou sur le type et la valeur, soit une
+comparaison stricte. Ils renvoient un boolean, true si les éléments sont égaux pour la comparaison ou false s'ils ne le
+sont pas.
 
 | Opération | Syntaxe | Exemple |
 |--|--|--|
@@ -60,7 +64,9 @@ Les opérateurs de comparaison effectuent une comparaison portant sur la valeur 
 
 #### Égalité
 
-Pour comparer une égalité non stricte, les valeurs seront converties. Un type peut être égal à un autre type si sa valeur convertie lui est égale. False peut être égal à une chaine vide, à une chaine qui contient 0, au nombre 0 ou à un tableau vide.
+Pour comparer une égalité non stricte, les valeurs seront converties. Un type peut être égal à un autre type si sa
+valeur convertie lui est égale. False peut être égal à une chaine vide, à une chaine qui contient 0, au nombre 0 ou à un
+tableau vide.
 
 ----------
 
@@ -114,13 +120,17 @@ $str .= $name;
 
 ## Conditions
 
-Le flux d'instructions peut être encapsulé dans des blocs qui s’exécutent si certaines conditions sont remplies. Les structures conditionnelles contrôlent les flux d'instructions et mettent en place la logique, l’algorithmique du programme.
+Le flux d'instructions peut être encapsulé dans des blocs qui s’exécutent si certaines conditions sont remplies. Les
+structures conditionnelles contrôlent les flux d'instructions et mettent en place la logique, l’algorithmique du
+programme.
 
 ### if else
 
-La structure if vérifie une condition dans ses parenthèses puis exécute les instructions dans le bloc délimité par ses accolades si la condition vaut true.
+La structure if vérifie une condition dans ses parenthèses puis exécute les instructions dans le bloc délimité par ses
+accolades si la condition vaut true.
 
-> Si la condition vaut false le code ne sera pas exécuté. Dans le cas d’absence d'opérateurs, les valeurs chaine de caractères vide, 0, false, et null sont équivalentes à false.
+> Si la condition vaut false le code ne sera pas exécuté. Dans le cas d’absence d'opérateurs, les valeurs chaines de
+> caractères vide, 0, false, et null sont équivalentes à false.
 
 ```php
 if (true == 1) {
@@ -128,7 +138,8 @@ if (true == 1) {
 }
 ```
 
-La structure if possède une clause else qui est optionnelle. Le bloc délimité par else sera exécuté dans le cas où la condition précédente ne vaut pas true.
+La structure if possède une clause else qui est optionnelle. Le bloc délimité par else sera exécuté dans le cas où la
+condition précédente ne vaut pas true.
 
 ```php
 if (true === 1) {
@@ -137,7 +148,8 @@ if (true === 1) {
 }
 ```
 
-La clause else peut aussi posséder une condition pour que son bloc soit exécuté et ainsi continuer de tester différentes conditions pour contrôler le flux d'instructions plus précisément.
+La clause else peut aussi posséder une condition pour que son bloc soit exécuté et ainsi continuer de tester différentes
+conditions pour contrôler le flux d'instructions plus précisément.
 
 ```php
 if (true === 1) {
@@ -149,7 +161,7 @@ if (true === 1) {
 
 #### Yoda condition
 
-La bonne pratique quant on essaye de comparer un variable à une valeur est d'utiliser le Yoda condition.
+La bonne pratique quand on essaye de comparer un variable à une valeur est d'utiliser le Yoda condition.
 
 ```php
 $foo = 0;
@@ -157,13 +169,16 @@ if (1 = $foo) {
 }
 ```
 
-Vous ne pouvez pas assigner le contenu d'une variable à une valeur. De cette manière, vous obtiendrez une erreur si par mégarde vous ne mettez qu'un seul signe égal.
+Vous ne pouvez pas assigner le contenu d'une variable à une valeur. De cette manière, vous obtiendrez une erreur si par
+mégarde vous ne mettez qu'un seul signe égal.
 
 ----------
 
 ### Ternaire
 
-L'opérateur ternaire est pratique pour vérifier une condition avant affectation mais pour ce faire il utilise trois opérandes. Le ? interroge la première opérande, si sa valeur peut être convertie à true alors la seconde opérande sera utilisée, sinon ce sera la troisième opérande.
+L'opérateur ternaire est pratique pour vérifier une condition avant affectation, mais pour ce faire il utilise trois
+opérandes. Le `?` interroge la première opérande, si sa valeur peut être convertie à true alors la seconde opérande sera
+utilisée, sinon ce sera la troisième opérande.
 
 ```php
 $foo = $operande1 ? $operande2 : $operande3;
@@ -179,11 +194,14 @@ Il existe également l'opérateur "??" ou fusion null.
 $foo = $operande1 ?? $operande2;
 ```
 
-L'expression retourne la seconde opérande si la première opérande est `null`, et la première opérande dans les autres cas.
+L'expression retourne la seconde opérande si la première opérande est `null`, et la première opérande dans les autres
+cas.
 
-En particulier, cet opérateur n'émet pas de notice ou avertissement si la partie gauche n'existe pas, exactement comme [isset()](https://www.php.net/manual/fr/function.isset.php). Ceci est particulièrement utile pour les clés des tableaux.
+En particulier, cet opérateur n'émet pas de notice ou avertissement si la partie gauche n'existe pas, exactement comme
+[isset()](https://www.php.net/manual/fr/function.isset.php). Ceci est particulièrement utile pour les clés des tableaux.
 
-L'opérateur de fusion Null peut aussi s'utiliser avec l'opérateur d'affectation. On l'appelle l'opérateur de coalescence nul.
+L'opérateur de fusion Null peut aussi s'utiliser avec l'opérateur d'affectation. On l'appelle l'opérateur de coalescence
+nul.
 
 ```php
 $operande1 ??= $operande2;
@@ -193,7 +211,8 @@ $operande1 ??= $operande2;
 
 ### switch
 
-La structure switch n'évalue pas une condition mais la valeur de retour d'une expression afin d'exécuter les instructions suivant l'étiquette correspondant à son égalité faible.
+La structure switch n'évalue pas une condition, mais la valeur de retour d'une expression afin d'exécuter les
+instructions suivant l'étiquette correspondant à son égalité faible.
 
 ```php
 switch (2 + 3) {
@@ -209,7 +228,9 @@ switch (2 + 3) {
 
 ### match
 
-La structure match évalue l'expression sur la base d'une vérification d'identité d'une valeur. De la même manière qu'une instruction switch, la valeur de retour de l'expression est comparée à plusieurs alternatives. Contrairement à switch, la comparaison est un contrôle d'identité plutôt qu'un contrôle d'égalité faible.
+La structure match évalue l'expression sur la base d'une vérification d'identité d'une valeur. De la même manière qu'une
+instruction switch, la valeur de retour de l'expression est comparée à plusieurs alternatives. Contrairement à switch,
+la comparaison est un contrôle d'identité plutôt qu'un contrôle d'égalité faible.
 
 ```php
 $return_value = match (expression) {  
@@ -225,7 +246,10 @@ $return_value = match (expression) {
 
 ### try catch
 
-L'instruction `try catch` est composée de deux blocs. Le premier bloc essaie d'exécuter une série d'instructions, si une exception est levée alors les instructions suivantes de ce bloc ne seront pas exécutées. Le bloc catch attrape l'exception dans son unique argument avant de le transmettre à son bloc contenant lui aussi des instructions destinées à traiter l'exception.
+L'instruction `try catch` est composée de deux blocs. Le premier bloc essaie d'exécuter une série d'instructions, si une
+exception est levée alors les instructions suivantes de ce bloc ne seront pas exécutées. Le bloc catch attrape
+l'exception dans son unique argument avant de le transmettre à son bloc contenant lui aussi des instructions destinées à
+traiter l'exception.
 
 ```php
 try {
@@ -246,7 +270,8 @@ try {
 }
 ```
 
-Le bloc `finally` s'utilise pour exécuter des instructions après avoir essayé d'exécuter des instructions ou après avoir attrapé une erreur. Il est utile pour effectuer un traitement qu'il y ait eu des erreurs ou non.
+Le bloc `finally` s'utilise pour exécuter des instructions après avoir essayé d'exécuter des instructions ou après avoir
+attrapé une erreur. Il est utile pour effectuer un traitement qu'il y ait eu des erreurs ou non.
 
 ```php
 try {
@@ -269,7 +294,8 @@ L'instruction throw lève un levable.
 throw new Exception();
 ```
 
-Il est possible de créer ses propres exceptions pour pouvoir attraper plus finement un type précis dans le catch mais il en existe des prédéfinies.
+Il est possible de créer ses propres exceptions pour pouvoir attraper plus finement un type précis dans le catch, mais
+il en existe des prédéfinies.
 
 [Exceptions](https://www.php.net/manual/fr/reserved.exceptions.php)
 
@@ -289,13 +315,15 @@ try {
 
 ## Itérations
 
-Une itération sert à répéter l'exécution d'instructions, pour parcourir un tableau ou un objet en peu de lignes il existe des structures itératives.
+Une itération sert à répéter l'exécution d'instructions, pour parcourir un tableau ou un objet en peu de lignes, il
+existe des structures itératives.
 
 ### while
 
 - while (condition) [{}]
 
-La boucle while s'appuie sur une condition. Tant que celle-ci est true, elle continuera à exécuter les instructions dans son bloc, jusqu'à ce que la condition devienne false ou qu'une instruction l'en fasse sortir.
+La boucle while s'appuie sur une condition. Tant que celle-ci est true, elle continuera à exécuter les instructions dans
+son bloc, jusqu'à ce que la condition devienne false ou qu'une instruction l'en fasse sortir.
 
 ```php
 $i = 0;
@@ -310,7 +338,8 @@ while ($i < 5) {
 
 - do [{}] while (condition);
 
-Contrairement à la boucle while, la condition est testé à la fin de chaque itération plutôt qu'au début. Dans une boucle do-while, la première itération est toujours exécuté.
+Contrairement à la boucle while, la condition est testée à la fin de chaque itération plutôt qu'au début. Dans une
+boucle do-while, la première itération est toujours exécutée.
 
 ```php
 $i = 0;
@@ -325,7 +354,9 @@ do {
 
 -   for ([initiale]; [condition]; [increment]) [{}]
 
-La boucle for s'appuie sur une expression initiale, une condition et une expression d'incrément pour effectuer une itération. Les expressions et la condition sont optionnelles, mais sans elles il faudra vérifier la condition d'itération à l'intérieur du bloc d'instruction.
+La boucle for s'appuie sur une expression initiale, une condition et une expression d'incrément pour effectuer une
+itération. Les expressions et la condition sont optionnelles, mais sans elles il faudra vérifier la condition
+d'itération à l'intérieur du bloc d'instruction.
 
 ```php
 for ($i = 0; $i < 5; $i++) {
@@ -339,7 +370,8 @@ for ($i = 0; $i < 5; $i++) {
 
 -   foreach ($array as $value) {}
 
-La boucle foreach peut itérer tous les objets itérables selon leurs mécanismes d'itération. Il parcourt la première opérande sur la valeur de ses propriétés ou de ses éléments qu'il affecte à la seconde opérande.
+La boucle foreach peut itérer tous les objets itérables selon leurs mécanismes d'itération. Il parcourt la première
+opérande sur la valeur de ses propriétés ou de ses éléments qu'il affecte à la seconde opérande.
 
 ```php
 $array = ["John", "Bryan"];
@@ -388,7 +420,3 @@ for ($i = 0; $i < 5; $i++) {
     echo $i; // 0, 1, 2, 4
 }
 ```
-
-----------
-
-[Retour au sommaire](_Sidebar.md)

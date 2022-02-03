@@ -2,7 +2,8 @@
 
 ## Récupération
 
-La fonction `file_get_contents` permet également de faire une requête http pour obtenir un flux distant. Il faut spécifier son argument `use_include_path` à `false` et fournir un contexte avec `stream_context_create`.
+La fonction `file_get_contents` permet également de faire une requête http pour obtenir un flux distant. Il faut
+spécifier son argument `use_include_path` à `false` et fournir un contexte avec `stream_context_create`.
 
 ### Contexte
 
@@ -21,7 +22,9 @@ $context = [
 
 ### Réponse
 
-Pour obtenir les informations de réponse comme le status code et les entêtes, après avoir fait une requête avec `file_get_contents`, une variable locale nommée `$http_response_header` sera disponible juste après fournissant les informations.
+Pour obtenir les informations de réponse comme le status code et les entêtes, après avoir fait une requête
+avec `file_get_contents`, une variable locale nommée `$http_response_header` sera disponible juste après fournissant les
+informations.
 
 ```php
 $body = file_get_content($url, false, $context);
@@ -36,11 +39,12 @@ var_dump($http_response_header);
 
 ### [Headers](https://en.wikipedia.org/wiki/List_of_HTTP_header_fields#Response_fields)
 
-Les entêtes d'une réponse correspond à des instructions que le navigateur doit prendre en compte, par exemple pour stocker la réponse en cache, ou pour formater son corps.
+Les entêtes d'une réponse correspondent à des instructions que le navigateur doit prendre en compte, par exemple pour
+stocker la réponse en cache, ou pour formater son corps.
 
 #### [header](https://www.php.net/manual/fr/function.header.php)
 
-La fonction `header` permet de spécifier une entête.
+La fonction `header` permet de spécifier un entête.
 
 Pour formater un document en XML par exemple.
 
@@ -71,19 +75,18 @@ header("Location: /some-url")
 ```
 
 ----------
-    
+
 ## [Status](https://developer.mozilla.org/fr/docs/Web/HTTP/Status)
 
-Un code de status d'une réponse indique son état, son status. Il est composé d'un nombre et d'un texte associé normalisé.
+Un code de status d'une réponse indique son état, son status. Il est composé d'un nombre et d'un texte associé
+normalisé.
 
-Vous avez déjà rencontré des pages 404, ceci est un code de status. Il y a 5 catégories de code pour indiquer une information, un succès, une redirection, une erreur ou une erreur interne.
+Vous avez déjà rencontré des pages 404, ceci est un code de status. Il y a 5 catégories de code pour indiquer une
+information, un succès, une redirection, une erreur ou une erreur interne.
 
-Pour définir le status d'une réponse en PHP il faut utiliser la fonction `header`, le protocole et sa version doivent être spécifiés. Vous remarquez que par défaut le status est 200 OK.
+Pour définir le status d'une réponse en PHP il faut utiliser la fonction `header`, le protocole et sa version doivent
+être spécifiés. Vous remarquez que par défaut le status est 200 OK.
 
 ```php
 header("HTTP/1.1 404 Not Found")
 ```
-
-----------
-
-[Retour au sommaire](_Sidebar.md)

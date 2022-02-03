@@ -2,7 +2,10 @@
 
 ## Historique
 
-PHP est un "langage de programmation" `libre`, principalement utilisé pour produire des pages Web dynamiques via un serveur HTTP, mais pouvant également fonctionner comme n'importe quel langage interprété de façon locale. PHP a permis de créer un grand nombre de sites web célèbres, comme Facebook et Wikipédia. Il est considéré comme une des bases de la création de sites web dits dynamiques mais également des applications web.
+PHP est un "langage de programmation" `libre`, principalement utilisé pour produire des pages Web dynamiques via un
+serveur HTTP, mais pouvant également fonctionner comme n'importe quel langage interprété de façon locale. PHP a permis
+de créer un grand nombre de sites web célèbres, comme Facebook et Wikipédia. Il est considéré comme une des bases de la
+création de sites web dits dynamiques, mais également des applications web.
 
 > I don't know how to stop it, there was never any intent to write a programming language.
 
@@ -50,29 +53,30 @@ PHP supporte 10 types basiques.
 
 PHP est un langage Back End. Il est alors interprété par sur un serveur et il nous faut un serveur local pour développer.
 
-En fonction de votre environnement, il existe des serveur avec **A**pache/**M**ySQL/**P**HP/PhpMyAdmin.
+En fonction de votre environnement, il existe des serveurs avec **A**pache/**M**ySQL/**P**HP/PhpMyAdmin.
 
 -   Apache
 
-Le logiciel libre Apache HTTP Server est un serveur HTTP créé et maintenu au sein de la fondation Apache. Jusqu'en avril 2019, ce fut le serveur HTTP le plus populaire du World Wide Web.
+Le logiciel libre Apache HTTP Server est un serveur HTTP créé et maintenu au sein de la fondation Apache. Jusqu'en avril
+2019, ce fut le serveur HTTP le plus populaire du World Wide Web.
 [NetCraft - Web Server Survey](https://news.netcraft.com/archives/2021/05/31/may-2021-web-server-survey.html)
 
 -   MySQL
 
-MySQL est un système de gestion de bases de données relationnelles. Il est distribué sous une double licence GPL et propriétaire.
+MySQL est un système de gestion de bases de données relationnelles. Il est distribué sous une double licence GPL et
+propriétaire.
 
 -   PhpMyAdmin
 
-PhpMyAdmin est une application Web de gestion pour les systèmes de gestion de base de données MySQL réalisée principalement en PHP et distribuée sous licence GNU GPL.
+PhpMyAdmin est une application Web de gestion pour les systèmes de gestion de base de données MySQL réalisée
+principalement en PHP et distribuée sous licence GNU GPL.
 
-[Laragon](https://laragon.org/) [Xampp](https://www.apachefriends.org/fr/index.html) [Wamp](https://www.wampserver.com/) [Mamp](https://www.mamp.info/en/downloads/)
+[Laragon](https://laragon.org/) [Xampp](https://www.apachefriends.org/fr/index.html) [Wamp](https://www.wampserver.com/)
+[Mamp](https://www.mamp.info/en/downloads/)
 
 ----------
 
 ## Documentation PHP
 
-La documentation PHP est surement l'une des documentations les plus facile à comprendre. Vous pourrez la trouver sur [PHP.net](https://www.php.net).
-
-----------
-
-[Retour au sommaire](_Sidebar.md)
+La documentation PHP est surement l'une des documentations les plus faciles à comprendre. Vous pourrez la trouver sur
+[PHP.net](https://www.php.net).

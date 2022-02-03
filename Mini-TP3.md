@@ -1,21 +1,15 @@
-# Mini-TP 3 : La portabilité
+# Mini-TP 3 : Le tableau de multiplication
 
-Le but de ce mini-TP est d'apporter la notion de portabilité, grâce au fonction que l'on a vu précédemment, au mini-TP 2.
+Le but des mini-TP est de mettre en pratique ce que vous avez acquis jusqu'à maintenant.
 
 ## Fonctionnement
 
-Le fonctionnement du mini-TP 2 doit être inchangé. Seul la notion de portabilité doit être mise en place.
-Le mini-TP doit pouvoir être réutilisé dans n'importe quel code par la suite, juste par un appel de fonction.
+À partir des chiffres de 1 à 10, le script doit remplir un tableau en deux dimensions.
 
 ## TP
 
-Je vous demande de modifier, soit dans le même fichier, soit dans un nouveau, le mini-TP 2 afin qu'il puisse être utilisé par un appel de fonction.
-Je vous laisse le libre choix :
-- Du nom de la fonction, du moment qu'il ai du sens.
-- Du nombre d'argument ou paramètre ainsi que leur nom, du moment qu'il ai du sens aussi.
-- De la valeur de retour, si vous en nécessité le besoin.
-Le typage, des paramètres ou de la valeur de retour, est obligatoire.
+Je vous demande de me développer un programme permettant de remplir automatique un tableau HTML de 10 par 10.
 
-----------
+Le résultat que vous devez obtenir :
 
-[Retour au sommaire](_Sidebar.md)
+![image](ressources/multiplication.png)

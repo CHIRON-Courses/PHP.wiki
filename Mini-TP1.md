@@ -1,19 +1,13 @@
-# Mini-TP 1 : Le tableau de multiplication
+# Mini-TP 1 : Le plus proche de zéro
 
 Le but des mini-TP est de mettre en pratique ce que vous avez acquis jusqu'à maintenant.
 
 ## Fonctionnement
 
-A partir des chiffres de 1 à 10, le script doit remplir un tableau en 2 dimensions.
+À partir d'un tableau de relevé de température, le script doit trouver le nombre positif ou négatif le plus proche de
+zéro.
 
 ## TP
 
-Je vous demande de me développer un programme permettant de remplir automatique un tableau HTML de 10 par 10.
-
-Le résultat que vous devez obtenir :
-
-![image](../ressources/multiplication.png)
-
-----------
-
-[Retour au sommaire](_Sidebar.md)
+Je vous demande de me développer un programme permettant de trouver le nombre le plus proche de zéro. Dans le cas d'une
+égalité, la priorité sera au nombre positif.

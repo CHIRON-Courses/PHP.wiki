@@ -2,7 +2,8 @@
 
 ## [Définition](https://www.php.net/manual/fr/reference.pcre.pattern.syntax.php)
 
-Une expression rationnelle ou régulière représente un motif qui sera utilisé pour vérifier s'il correspond à des données que l'on souhaite comparer ou extraire.
+Une expression rationnelle ou régulière représente un motif qui sera utilisé pour vérifier s'il correspond à des données
+que l'on souhaite comparer ou extraire.
 
 ### [preg_match](https://www.php.net/manual/fr/function.preg-match.php)
 
@@ -25,13 +26,16 @@ echo filter_var('foobar', FILTER_VALIDATE_REGEXP, [
 ]); // foobar
 ```
 
-Nous pouvons savoir si une chaine de caractère correspond au motif passé en premier argument et également extraire les motifs correspondants. Nous allons passez en revue la syntaxe des expressions régulières pour valider nos données entrantes.
+Nous pouvons savoir si une chaine de caractère correspond au motif passé en premier argument et également extraire les
+motifs correspondants. Nous allons passez en revue la syntaxe des expressions régulières pour valider nos données
+entrantes.
 
 ----------
 
 ## [Délimiteurs](https://www.php.net/manual/fr/regexp.reference.delimiters.php)
 
-Lors de l'utilisation des fonctions PCRE, il est nécessaire que le motif soit encadré par des délimiteurs. Un délimiteur peut être n'importe quel caractère non alpha-numérique autre qu'un backslash ou qu'un espace.
+Lors de l'utilisation des fonctions PCRE, il est nécessaire que le motif soit encadré par des délimiteurs. Un délimiteur
+peut être n'importe quel caractère non-alpha-numérique autre qu'un backslash ou qu'un espace.
 
 ```php
 $regex = "#foobar#";
@@ -106,7 +110,8 @@ echo preg_match('#[^A-Z]#', 'HELLO', $matches); // 1
 
 ## [Classe de caractères](https://www.php.net/manual/fr/regexp.reference.character-classes.php)
 
-Afin de décrire des ensembles de caractères plus simplement, les classes de caractères représentent des ensembles de caractères.
+Afin de décrire des ensembles de caractères plus simplement, les classes de caractères représentent des ensembles de
+caractères.
 
 | Correspondance | Classe | Syntaxe |
 |--|--|--|
