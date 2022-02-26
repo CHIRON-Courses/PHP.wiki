@@ -106,7 +106,7 @@ L'opérateur de concaténation est le point...
 
 ```php
 $name = "John";
-"Hello " . $name
+"Hello " . $name;
 ```
 
 L'opérateur de concaténation peut s'utiliser avec celui d'affectation
