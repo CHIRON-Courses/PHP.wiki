@@ -147,7 +147,3 @@ Les quantificateurs permettent de quantifier des caractères dans un motif.
 ```php
 echo preg_match('#(foo){2}#', 'foobar', $matches); // 0
 ```
-
-----------
-
-[Retour au sommaire](_Sidebar.md)
