@@ -103,7 +103,7 @@ echo preg_match('#[aeiou]#', 'Hello', $matches); // 1
 ```
 
 ```php
-echo preg_match('#[^A-Z]#', 'HELLO', $matches); // 1
+echo preg_match('#[^a-z]#', 'HELLO', $matches); // 1
 ```
 
 ----------
