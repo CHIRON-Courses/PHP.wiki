@@ -94,7 +94,7 @@ $raws = $sth->fetchAll();
 - Personnaliser le mode de lecture
 
 ```php
-$sth->setFetchMode(PDO::FETCH::ASSOC);
+$sth->setFetchMode(PDO::FETCH_ASSOC);
 ```
 
 ----------

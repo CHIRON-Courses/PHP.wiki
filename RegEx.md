@@ -138,8 +138,8 @@ Les quantificateurs permettent de quantifier des caractères dans un motif.
 | Aucun ou plusieurs fois | * | #x*# |
 | Une ou plusieurs fois | + | #x+# |
 | Aucune ou une fois | ? | #x?# |
-| S'il est précédé par y | (?=) | #x(?=y)# |
-| S'il n'est pas précédé par y | (?!) | #x(?!y)# |
+| Si y est précédé par x | (?=) | #x(?=y)# |
+| Si y n'est pas précédé par x | (?!) | #x(?!y)# |
 | Correspond à n occurrences | {n} | #x{n}# |
 | Correspond à n occurrences ou plus | {n,} | #x{n,}# |
 | Correspond à un intervalle entre n et m occurrences | {n,m} | #x{n,m}# |
