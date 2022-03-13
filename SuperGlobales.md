@@ -153,7 +153,7 @@ echo filter_input(INPUT_COOKIE, "hello"); // world
 une datetime dépassé.
 
 ```php
-setcookie('hello', null, strtotime('yesterday'));
+setcookie('hello', "", strtotime('yesterday'));
 ```
 
 La bonne pratique voudrait qu'on supprime à la fois la paire clé-valeur dans la Superglobale et le cookie dans le
@@ -162,7 +162,7 @@ navigateur.
 ```php
 if (isset($_COOKIE['hello'])) {
     unset($_COOKIE['hello']);
-    setcookie('hello', null, strtotime('yesterday'));
+    setcookie('hello', "", strtotime('yesterday'));
     echo "Cookie supprimé";
 } else {
     echo "Ce cookie n'existe pas/plus";

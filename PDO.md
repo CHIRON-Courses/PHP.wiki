@@ -32,7 +32,7 @@ Le `Data Source Name`, en argument un, doit posséder au moins **le type de driv
 
 ```php
 $dbh = new PDO(
-    "mysql:host=some_hostlhost;dbname=some_database_name;charset=UTF8",
+    "mysql:host=some_host;dbname=some_database_name;charset=UTF8",
     "user",
     "password", [
         PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION
